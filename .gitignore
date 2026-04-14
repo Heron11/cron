@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Per-job last-run timestamps (machine-local)
+.cron_scheduler_state.json
+jobs/.cron_scheduler_state.json
+
+# Background wrapper logs + PID (scripts/start-background.sh)
+.cron/
